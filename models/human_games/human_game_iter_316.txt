@@ -1,0 +1,240 @@
+winner=PLAYER1
+moves=79
+
+1. mover=PLAYER1 human=true move=PawnMove(from=Position(x=4, y=8), to=Position(x=4, y=7))
+boardBefore=PLAYER1|Position(x=4, y=8)|Position(x=4, y=0)|10|10|
+
+2. mover=PLAYER2 human=false move=PawnMove(from=Position(x=4, y=0), to=Position(x=4, y=1))
+boardBefore=PLAYER2|Position(x=4, y=7)|Position(x=4, y=0)|10|10|
+
+3. mover=PLAYER1 human=true move=PawnMove(from=Position(x=4, y=7), to=Position(x=4, y=6))
+boardBefore=PLAYER1|Position(x=4, y=7)|Position(x=4, y=1)|10|10|
+
+4. mover=PLAYER2 human=false move=PawnMove(from=Position(x=4, y=1), to=Position(x=4, y=2))
+boardBefore=PLAYER2|Position(x=4, y=6)|Position(x=4, y=1)|10|10|
+
+5. mover=PLAYER1 human=true move=PawnMove(from=Position(x=4, y=6), to=Position(x=4, y=5))
+boardBefore=PLAYER1|Position(x=4, y=6)|Position(x=4, y=2)|10|10|
+
+6. mover=PLAYER2 human=false move=PawnMove(from=Position(x=4, y=2), to=Position(x=4, y=3))
+boardBefore=PLAYER2|Position(x=4, y=5)|Position(x=4, y=2)|10|10|
+
+7. mover=PLAYER1 human=true move=PawnMove(from=Position(x=4, y=5), to=Position(x=4, y=4))
+boardBefore=PLAYER1|Position(x=4, y=5)|Position(x=4, y=3)|10|10|
+
+8. mover=PLAYER2 human=false move=PawnMove(from=Position(x=4, y=3), to=Position(x=4, y=5))
+boardBefore=PLAYER2|Position(x=4, y=4)|Position(x=4, y=3)|10|10|
+
+9. mover=PLAYER1 human=true move=PawnMove(from=Position(x=4, y=4), to=Position(x=4, y=3))
+boardBefore=PLAYER1|Position(x=4, y=4)|Position(x=4, y=5)|10|10|
+
+10. mover=PLAYER2 human=false move=PawnMove(from=Position(x=4, y=5), to=Position(x=4, y=6))
+boardBefore=PLAYER2|Position(x=4, y=3)|Position(x=4, y=5)|10|10|
+
+11. mover=PLAYER1 human=true move=PawnMove(from=Position(x=4, y=3), to=Position(x=4, y=2))
+boardBefore=PLAYER1|Position(x=4, y=3)|Position(x=4, y=6)|10|10|
+
+12. mover=PLAYER2 human=false move=PawnMove(from=Position(x=4, y=6), to=Position(x=4, y=7))
+boardBefore=PLAYER2|Position(x=4, y=2)|Position(x=4, y=6)|10|10|
+
+13. mover=PLAYER1 human=true move=PawnMove(from=Position(x=4, y=2), to=Position(x=5, y=2))
+boardBefore=PLAYER1|Position(x=4, y=2)|Position(x=4, y=7)|10|10|
+
+14. mover=PLAYER2 human=false move=FenceMove(orientation=H, row=0, col=0)
+boardBefore=PLAYER2|Position(x=5, y=2)|Position(x=4, y=7)|10|10|
+
+15. mover=PLAYER1 human=true move=PawnMove(from=Position(x=5, y=2), to=Position(x=5, y=1))
+boardBefore=PLAYER1|Position(x=5, y=2)|Position(x=4, y=7)|10|9|H:0,0;
+
+16. mover=PLAYER2 human=false move=FenceMove(orientation=H, row=0, col=4)
+boardBefore=PLAYER2|Position(x=5, y=1)|Position(x=4, y=7)|10|9|H:0,0;
+
+17. mover=PLAYER1 human=true move=PawnMove(from=Position(x=5, y=1), to=Position(x=6, y=1))
+boardBefore=PLAYER1|Position(x=5, y=1)|Position(x=4, y=7)|10|8|H:0,0;H:0,4;
+
+18. mover=PLAYER2 human=false move=FenceMove(orientation=H, row=0, col=6)
+boardBefore=PLAYER2|Position(x=6, y=1)|Position(x=4, y=7)|10|8|H:0,0;H:0,4;
+
+19. mover=PLAYER1 human=true move=PawnMove(from=Position(x=6, y=1), to=Position(x=7, y=1))
+boardBefore=PLAYER1|Position(x=6, y=1)|Position(x=4, y=7)|10|7|H:0,0;H:0,4;H:0,6;
+
+20. mover=PLAYER2 human=false move=FenceMove(orientation=V, row=1, col=7)
+boardBefore=PLAYER2|Position(x=7, y=1)|Position(x=4, y=7)|10|7|H:0,0;H:0,4;H:0,6;
+
+21. mover=PLAYER1 human=true move=PawnMove(from=Position(x=7, y=1), to=Position(x=6, y=1))
+boardBefore=PLAYER1|Position(x=7, y=1)|Position(x=4, y=7)|10|6|H:0,0;H:0,4;H:0,6;V:1,7;
+
+22. mover=PLAYER2 human=false move=FenceMove(orientation=H, row=0, col=2)
+boardBefore=PLAYER2|Position(x=6, y=1)|Position(x=4, y=7)|10|6|H:0,0;H:0,4;H:0,6;V:1,7;
+
+23. mover=PLAYER1 human=true move=FenceMove(orientation=H, row=2, col=5)
+boardBefore=PLAYER1|Position(x=6, y=1)|Position(x=4, y=7)|10|5|H:0,0;H:0,2;H:0,4;H:0,6;V:1,7;
+
+24. mover=PLAYER2 human=false move=FenceMove(orientation=V, row=1, col=6)
+boardBefore=PLAYER2|Position(x=6, y=1)|Position(x=4, y=7)|9|5|H:0,0;H:0,2;H:0,4;H:0,6;H:2,5;V:1,7;
+
+25. mover=PLAYER1 human=true move=PawnMove(from=Position(x=6, y=1), to=Position(x=5, y=1))
+boardBefore=PLAYER1|Position(x=6, y=1)|Position(x=4, y=7)|9|4|H:0,0;H:0,2;H:0,4;H:0,6;H:2,5;V:1,6;V:1,7;
+
+26. mover=PLAYER2 human=false move=FenceMove(orientation=H, row=2, col=3)
+boardBefore=PLAYER2|Position(x=5, y=1)|Position(x=4, y=7)|9|4|H:0,0;H:0,2;H:0,4;H:0,6;H:2,5;V:1,6;V:1,7;
+
+27. mover=PLAYER1 human=true move=PawnMove(from=Position(x=5, y=1), to=Position(x=4, y=1))
+boardBefore=PLAYER1|Position(x=5, y=1)|Position(x=4, y=7)|9|3|H:0,0;H:0,2;H:0,4;H:0,6;H:2,3;H:2,5;V:1,6;V:1,7;
+
+28. mover=PLAYER2 human=false move=FenceMove(orientation=H, row=2, col=1)
+boardBefore=PLAYER2|Position(x=4, y=1)|Position(x=4, y=7)|9|3|H:0,0;H:0,2;H:0,4;H:0,6;H:2,3;H:2,5;V:1,6;V:1,7;
+
+29. mover=PLAYER1 human=true move=FenceMove(orientation=V, row=0, col=3)
+boardBefore=PLAYER1|Position(x=4, y=1)|Position(x=4, y=7)|9|2|H:0,0;H:0,2;H:0,4;H:0,6;H:2,1;H:2,3;H:2,5;V:1,6;V:1,7;
+
+30. mover=PLAYER2 human=false move=FenceMove(orientation=H, row=1, col=4)
+boardBefore=PLAYER2|Position(x=4, y=1)|Position(x=4, y=7)|8|2|H:0,0;H:0,2;H:0,4;H:0,6;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;
+
+31. mover=PLAYER1 human=true move=PawnMove(from=Position(x=4, y=1), to=Position(x=5, y=1))
+boardBefore=PLAYER1|Position(x=4, y=1)|Position(x=4, y=7)|8|1|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;
+
+32. mover=PLAYER2 human=false move=FenceMove(orientation=V, row=2, col=0)
+boardBefore=PLAYER2|Position(x=5, y=1)|Position(x=4, y=7)|8|1|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;
+
+33. mover=PLAYER1 human=true move=PawnMove(from=Position(x=5, y=1), to=Position(x=6, y=1))
+boardBefore=PLAYER1|Position(x=5, y=1)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+34. mover=PLAYER2 human=false move=PawnMove(from=Position(x=4, y=7), to=Position(x=5, y=7))
+boardBefore=PLAYER2|Position(x=6, y=1)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+35. mover=PLAYER1 human=true move=PawnMove(from=Position(x=6, y=1), to=Position(x=6, y=2))
+boardBefore=PLAYER1|Position(x=6, y=1)|Position(x=5, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+36. mover=PLAYER2 human=false move=PawnMove(from=Position(x=5, y=7), to=Position(x=4, y=7))
+boardBefore=PLAYER2|Position(x=6, y=2)|Position(x=5, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+37. mover=PLAYER1 human=true move=PawnMove(from=Position(x=6, y=2), to=Position(x=5, y=2))
+boardBefore=PLAYER1|Position(x=6, y=2)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+38. mover=PLAYER2 human=false move=PawnMove(from=Position(x=4, y=7), to=Position(x=5, y=7))
+boardBefore=PLAYER2|Position(x=5, y=2)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+39. mover=PLAYER1 human=true move=PawnMove(from=Position(x=5, y=2), to=Position(x=4, y=2))
+boardBefore=PLAYER1|Position(x=5, y=2)|Position(x=5, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+40. mover=PLAYER2 human=false move=PawnMove(from=Position(x=5, y=7), to=Position(x=4, y=7))
+boardBefore=PLAYER2|Position(x=4, y=2)|Position(x=5, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+41. mover=PLAYER1 human=true move=PawnMove(from=Position(x=4, y=2), to=Position(x=3, y=2))
+boardBefore=PLAYER1|Position(x=4, y=2)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+42. mover=PLAYER2 human=false move=PawnMove(from=Position(x=4, y=7), to=Position(x=3, y=7))
+boardBefore=PLAYER2|Position(x=3, y=2)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+43. mover=PLAYER1 human=true move=PawnMove(from=Position(x=3, y=2), to=Position(x=2, y=2))
+boardBefore=PLAYER1|Position(x=3, y=2)|Position(x=3, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+44. mover=PLAYER2 human=false move=PawnMove(from=Position(x=3, y=7), to=Position(x=4, y=7))
+boardBefore=PLAYER2|Position(x=2, y=2)|Position(x=3, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+45. mover=PLAYER1 human=true move=PawnMove(from=Position(x=2, y=2), to=Position(x=1, y=2))
+boardBefore=PLAYER1|Position(x=2, y=2)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+46. mover=PLAYER2 human=false move=PawnMove(from=Position(x=4, y=7), to=Position(x=3, y=7))
+boardBefore=PLAYER2|Position(x=1, y=2)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+47. mover=PLAYER1 human=true move=PawnMove(from=Position(x=1, y=2), to=Position(x=1, y=1))
+boardBefore=PLAYER1|Position(x=1, y=2)|Position(x=3, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+48. mover=PLAYER2 human=false move=PawnMove(from=Position(x=3, y=7), to=Position(x=4, y=7))
+boardBefore=PLAYER2|Position(x=1, y=1)|Position(x=3, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+49. mover=PLAYER1 human=true move=PawnMove(from=Position(x=1, y=1), to=Position(x=0, y=1))
+boardBefore=PLAYER1|Position(x=1, y=1)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+50. mover=PLAYER2 human=false move=PawnMove(from=Position(x=4, y=7), to=Position(x=3, y=7))
+boardBefore=PLAYER2|Position(x=0, y=1)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+51. mover=PLAYER1 human=true move=PawnMove(from=Position(x=0, y=1), to=Position(x=0, y=2))
+boardBefore=PLAYER1|Position(x=0, y=1)|Position(x=3, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+52. mover=PLAYER2 human=false move=PawnMove(from=Position(x=3, y=7), to=Position(x=4, y=7))
+boardBefore=PLAYER2|Position(x=0, y=2)|Position(x=3, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+53. mover=PLAYER1 human=true move=PawnMove(from=Position(x=0, y=2), to=Position(x=0, y=3))
+boardBefore=PLAYER1|Position(x=0, y=2)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+54. mover=PLAYER2 human=false move=PawnMove(from=Position(x=4, y=7), to=Position(x=3, y=7))
+boardBefore=PLAYER2|Position(x=0, y=3)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+55. mover=PLAYER1 human=true move=PawnMove(from=Position(x=0, y=3), to=Position(x=0, y=4))
+boardBefore=PLAYER1|Position(x=0, y=3)|Position(x=3, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+56. mover=PLAYER2 human=false move=PawnMove(from=Position(x=3, y=7), to=Position(x=4, y=7))
+boardBefore=PLAYER2|Position(x=0, y=4)|Position(x=3, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+57. mover=PLAYER1 human=true move=PawnMove(from=Position(x=0, y=4), to=Position(x=1, y=4))
+boardBefore=PLAYER1|Position(x=0, y=4)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+58. mover=PLAYER2 human=false move=PawnMove(from=Position(x=4, y=7), to=Position(x=3, y=7))
+boardBefore=PLAYER2|Position(x=1, y=4)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+59. mover=PLAYER1 human=true move=PawnMove(from=Position(x=1, y=4), to=Position(x=2, y=4))
+boardBefore=PLAYER1|Position(x=1, y=4)|Position(x=3, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+60. mover=PLAYER2 human=false move=PawnMove(from=Position(x=3, y=7), to=Position(x=4, y=7))
+boardBefore=PLAYER2|Position(x=2, y=4)|Position(x=3, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+61. mover=PLAYER1 human=true move=PawnMove(from=Position(x=2, y=4), to=Position(x=3, y=4))
+boardBefore=PLAYER1|Position(x=2, y=4)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+62. mover=PLAYER2 human=false move=PawnMove(from=Position(x=4, y=7), to=Position(x=3, y=7))
+boardBefore=PLAYER2|Position(x=3, y=4)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+63. mover=PLAYER1 human=true move=PawnMove(from=Position(x=3, y=4), to=Position(x=4, y=4))
+boardBefore=PLAYER1|Position(x=3, y=4)|Position(x=3, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+64. mover=PLAYER2 human=false move=PawnMove(from=Position(x=3, y=7), to=Position(x=4, y=7))
+boardBefore=PLAYER2|Position(x=4, y=4)|Position(x=3, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+65. mover=PLAYER1 human=true move=PawnMove(from=Position(x=4, y=4), to=Position(x=5, y=4))
+boardBefore=PLAYER1|Position(x=4, y=4)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+66. mover=PLAYER2 human=false move=PawnMove(from=Position(x=4, y=7), to=Position(x=5, y=7))
+boardBefore=PLAYER2|Position(x=5, y=4)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+67. mover=PLAYER1 human=true move=PawnMove(from=Position(x=5, y=4), to=Position(x=6, y=4))
+boardBefore=PLAYER1|Position(x=5, y=4)|Position(x=5, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+68. mover=PLAYER2 human=false move=PawnMove(from=Position(x=5, y=7), to=Position(x=4, y=7))
+boardBefore=PLAYER2|Position(x=6, y=4)|Position(x=5, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+69. mover=PLAYER1 human=true move=PawnMove(from=Position(x=6, y=4), to=Position(x=7, y=4))
+boardBefore=PLAYER1|Position(x=6, y=4)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+70. mover=PLAYER2 human=false move=PawnMove(from=Position(x=4, y=7), to=Position(x=5, y=7))
+boardBefore=PLAYER2|Position(x=7, y=4)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+71. mover=PLAYER1 human=true move=PawnMove(from=Position(x=7, y=4), to=Position(x=8, y=4))
+boardBefore=PLAYER1|Position(x=7, y=4)|Position(x=5, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+72. mover=PLAYER2 human=false move=PawnMove(from=Position(x=5, y=7), to=Position(x=4, y=7))
+boardBefore=PLAYER2|Position(x=8, y=4)|Position(x=5, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+73. mover=PLAYER1 human=true move=PawnMove(from=Position(x=8, y=4), to=Position(x=8, y=3))
+boardBefore=PLAYER1|Position(x=8, y=4)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+74. mover=PLAYER2 human=false move=PawnMove(from=Position(x=4, y=7), to=Position(x=5, y=7))
+boardBefore=PLAYER2|Position(x=8, y=3)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+75. mover=PLAYER1 human=true move=PawnMove(from=Position(x=8, y=3), to=Position(x=8, y=2))
+boardBefore=PLAYER1|Position(x=8, y=3)|Position(x=5, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+76. mover=PLAYER2 human=false move=PawnMove(from=Position(x=5, y=7), to=Position(x=4, y=7))
+boardBefore=PLAYER2|Position(x=8, y=2)|Position(x=5, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+77. mover=PLAYER1 human=true move=PawnMove(from=Position(x=8, y=2), to=Position(x=8, y=1))
+boardBefore=PLAYER1|Position(x=8, y=2)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+78. mover=PLAYER2 human=false move=PawnMove(from=Position(x=4, y=7), to=Position(x=5, y=7))
+boardBefore=PLAYER2|Position(x=8, y=1)|Position(x=4, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
+79. mover=PLAYER1 human=true move=PawnMove(from=Position(x=8, y=1), to=Position(x=8, y=0))
+boardBefore=PLAYER1|Position(x=8, y=1)|Position(x=5, y=7)|8|0|H:0,0;H:0,2;H:0,4;H:0,6;H:1,4;H:2,1;H:2,3;H:2,5;V:0,3;V:1,6;V:1,7;V:2,0;
+
